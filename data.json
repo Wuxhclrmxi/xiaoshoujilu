@@ -100,5 +100,18 @@
       "base": 0
     }
   ],
-  "orders": []
+  "orders": [
+    {
+      "date": "2026-12-05",
+      "storeId": "1",
+      "productId": "p15",
+      "qty": 1,
+      "deadline": "2026-12-08",
+      "orderNo": "",
+      "ship": "pending",
+      "make": "todo",
+      "note": "",
+      "id": "omxbj2fbims83"
+    }
+  ]
 }
