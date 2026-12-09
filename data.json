@@ -340,7 +340,7 @@
       "qty": 1,
       "deadline": "2026-12-12",
       "orderNo": "261207-605909163550902",
-      "ship": "shipped",
+      "ship": "pending",
       "make": "done",
       "note": "",
       "id": "omxd2ny21biof"
@@ -352,7 +352,7 @@
       "qty": 1,
       "deadline": "2026-12-12",
       "orderNo": "261207-555556596063244",
-      "ship": "shipped",
+      "ship": "pending",
       "make": "done",
       "note": "",
       "id": "omxd3oyu6gb3z"
