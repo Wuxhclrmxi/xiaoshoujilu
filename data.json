@@ -522,6 +522,18 @@
       "make": "todo",
       "note": "浅蓝色",
       "id": "omxik1mwu7tys"
+    },
+    {
+      "date": "2026-12-11",
+      "storeId": "2",
+      "productId": "p11",
+      "qty": 1,
+      "deadline": "2026-12-15",
+      "orderNo": "",
+      "ship": "pending",
+      "make": "todo",
+      "note": "哑光蓝下沉式纸巾盒货物补发",
+      "id": "omxivtbqktlfn"
     }
   ]
 }
