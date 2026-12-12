@@ -433,18 +433,6 @@
       "id": "omxeppfmkh4ny"
     },
     {
-      "date": "2026-12-09",
-      "storeId": "2",
-      "productId": "pmxfnbthuogyz",
-      "qty": 1,
-      "deadline": "2026-12-14",
-      "orderNo": "261209-540457101631923",
-      "ship": "pending",
-      "make": "todo",
-      "note": "",
-      "id": "omxfnclxu4r82"
-    },
-    {
       "date": "2026-12-11",
       "storeId": "1",
       "productId": "pmxihnx5yyk0t",
@@ -561,7 +549,7 @@
       "orderNo": "261209-540457101631923",
       "ship": "pending",
       "make": "todo",
-      "note": "要丝绸粉",
+      "note": "",
       "id": "omxk3uboq484g"
     }
   ]
