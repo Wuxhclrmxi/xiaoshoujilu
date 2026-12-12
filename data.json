@@ -495,18 +495,6 @@
     {
       "date": "2026-12-11",
       "storeId": "2",
-      "productId": "pmxihnx5yyk0t",
-      "qty": 1,
-      "deadline": "2026-12-25",
-      "orderNo": "261211-507112384940158",
-      "ship": "pending",
-      "make": "todo",
-      "note": "浅蓝色",
-      "id": "omxik1mwu7tys"
-    },
-    {
-      "date": "2026-12-11",
-      "storeId": "2",
       "productId": "p11",
       "qty": 1,
       "deadline": "2026-12-15",
