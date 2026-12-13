@@ -551,6 +551,18 @@
       "make": "todo",
       "note": "",
       "id": "omxldlz6ne2jf"
+    },
+    {
+      "date": "2026-12-13",
+      "storeId": "1",
+      "productId": "p15",
+      "qty": 1,
+      "deadline": "2026-12-18",
+      "orderNo": "",
+      "ship": "pending",
+      "make": "todo",
+      "note": "客户结全款，要求先垫付邮费",
+      "id": "omxlxv8vv3yf4"
     }
   ]
 }
