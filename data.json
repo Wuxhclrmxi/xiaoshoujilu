@@ -1018,7 +1018,7 @@
     }
   ],
   "rates": {
-    "hour": 0
+    "hour": 0.1
   },
   "materials": [
     {
