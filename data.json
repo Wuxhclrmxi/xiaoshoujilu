@@ -315,14 +315,7 @@
   "rates": {
     "hour": 0.1
   },
-  "materials": [
-    {
-      "id": "m5",
-      "name": "ABS",
-      "price": 0.25,
-      "cost": 0
-    }
-  ],
+  "materials": [],
   "colors": [
     {
       "id": "c1",
