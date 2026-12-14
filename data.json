@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "stores": [
     {
       "id": "1",
@@ -221,7 +221,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-06",
@@ -244,7 +245,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-05",
@@ -267,7 +269,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-05",
@@ -290,7 +293,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-06",
@@ -313,7 +317,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-06",
@@ -336,7 +341,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-06",
@@ -359,7 +365,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-03",
@@ -382,7 +389,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-03",
@@ -405,7 +413,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-02",
@@ -428,7 +437,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-02",
@@ -451,7 +461,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-02",
@@ -474,7 +485,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-01",
@@ -497,7 +509,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-07",
@@ -520,7 +533,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-02",
@@ -543,7 +557,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-07",
@@ -566,7 +581,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-07",
@@ -589,7 +605,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-07",
@@ -612,7 +629,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-07",
@@ -635,7 +653,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-08",
@@ -658,7 +677,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-08",
@@ -681,7 +701,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-08",
@@ -704,7 +725,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-08",
@@ -727,7 +749,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-11",
@@ -750,7 +773,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-11",
@@ -773,7 +797,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-11",
@@ -796,7 +821,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-11",
@@ -819,7 +845,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-11",
@@ -842,7 +869,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-11",
@@ -865,7 +893,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-12",
@@ -888,7 +917,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-09",
@@ -911,7 +941,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-11",
@@ -934,7 +965,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-13",
@@ -957,7 +989,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     },
     {
       "date": "2026-12-13",
@@ -980,7 +1013,8 @@
       "discount": 0,
       "comps": [],
       "matId": "",
-      "grams": 0
+      "grams": 0,
+      "custom": false
     }
   ],
   "rates": {
