@@ -317,12 +317,6 @@
   },
   "materials": [
     {
-      "id": "m2",
-      "name": "哑光PLA",
-      "price": 0.18,
-      "cost": 0
-    },
-    {
       "id": "m3",
       "name": "人鱼姬",
       "price": 0.25,
