@@ -43,7 +43,7 @@
       "qty": 1,
       "deadline": "",
       "orderNo": "",
-      "colorId": "",
+      "colorId": "c3",
       "custom": false,
       "ship": "pending",
       "make": "done",
