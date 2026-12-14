@@ -19,7 +19,20 @@
       "id": "pmxn2z0eb1kup",
       "name": "werwer收纳小屋",
       "base": 0,
-      "variants": []
+      "variants": [
+        {
+          "id": "vmxn31l9jihd5",
+          "comps": [
+            {
+              "matId": "mmxn318k92dbi",
+              "grams": 840
+            }
+          ],
+          "extraGrams": 0,
+          "hours": 0,
+          "price": 0
+        }
+      ]
     }
   ],
   "orders": [],
