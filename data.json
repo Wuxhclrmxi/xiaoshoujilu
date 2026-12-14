@@ -23,24 +23,7 @@
       "id": "p1",
       "name": "werwer蝴蝶结发圈收纳架粉色",
       "base": 0,
-      "variants": [
-        {
-          "id": "vmxmzi1a2ua0y",
-          "comps": [
-            {
-              "matId": "m1",
-              "grams": 25
-            },
-            {
-              "matId": "m4",
-              "grams": 6
-            }
-          ],
-          "extraGrams": 5,
-          "hours": 6,
-          "price": 20
-        }
-      ]
+      "variants": []
     },
     {
       "id": "p2",
