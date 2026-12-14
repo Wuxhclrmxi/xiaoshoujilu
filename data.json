@@ -16,24 +16,6 @@
   ],
   "products": [
     {
-      "id": "pmxbkba1fh0ck",
-      "name": "丝绸粉色收纳盒掀盖版",
-      "base": 0,
-      "variants": []
-    },
-    {
-      "id": "pmxd2jdhs2rfr",
-      "name": "定制款*2（23*23*23）哑光推拉款+丝绸掀盖款打孔",
-      "base": 0,
-      "variants": []
-    },
-    {
-      "id": "pmxe1yx57fnhd",
-      "name": "粉色小屋收纳盒无房顶款",
-      "base": 0,
-      "variants": []
-    },
-    {
       "id": "pmxfnbthuogyz",
       "name": "werwer桌面小抽屉粉色",
       "base": 0,
@@ -53,30 +35,6 @@
     }
   ],
   "orders": [
-    {
-      "date": "2026-12-07",
-      "storeId": "3",
-      "productId": "pmxd2jdhs2rfr",
-      "qty": 1,
-      "deadline": "2026-12-13",
-      "orderNo": "261207-542847855002250",
-      "ship": "pending",
-      "make": "todo",
-      "note": "",
-      "id": "omxd2ktyry4it",
-      "logi": 0,
-      "price": 0,
-      "colorId": "",
-      "extraGrams": 0,
-      "hours": 0,
-      "waste": 0,
-      "modelingFee": 0,
-      "discount": 0,
-      "comps": [],
-      "matId": "",
-      "grams": 0,
-      "custom": false
-    },
     {
       "date": "2026-12-11",
       "storeId": "1",
