@@ -16,12 +16,6 @@
   ],
   "products": [
     {
-      "id": "p11",
-      "name": "werwer抽拉式收纳盒哑光蓝色",
-      "base": 0,
-      "variants": []
-    },
-    {
       "id": "p12",
       "name": "werwer抽拉式收纳盒哑光粉色",
       "base": 0,
@@ -178,30 +172,6 @@
       "make": "todo",
       "note": "",
       "id": "omxijt29nagxv",
-      "logi": 0,
-      "price": 0,
-      "colorId": "",
-      "extraGrams": 0,
-      "hours": 0,
-      "waste": 0,
-      "modelingFee": 0,
-      "discount": 0,
-      "comps": [],
-      "matId": "",
-      "grams": 0,
-      "custom": false
-    },
-    {
-      "date": "2026-12-11",
-      "storeId": "2",
-      "productId": "p11",
-      "qty": 1,
-      "deadline": "2026-12-15",
-      "orderNo": "",
-      "ship": "pending",
-      "make": "todo",
-      "note": "哑光蓝下沉式纸巾盒货物补发",
-      "id": "omxivtbqktlfn",
       "logi": 0,
       "price": 0,
       "colorId": "",
