@@ -61,7 +61,9 @@
       "logi": 0,
       "modelingFee": 0,
       "discount": 0,
-      "waste": 0
+      "waste": 11,
+      "matId": "",
+      "grams": 0
     }
   ],
   "rates": {
