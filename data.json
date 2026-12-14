@@ -317,18 +317,6 @@
   },
   "materials": [
     {
-      "id": "m3",
-      "name": "人鱼姬",
-      "price": 0.25,
-      "cost": 0
-    },
-    {
-      "id": "m4",
-      "name": "PETG",
-      "price": 0.15,
-      "cost": 0
-    },
-    {
       "id": "m5",
       "name": "ABS",
       "price": 0.25,
