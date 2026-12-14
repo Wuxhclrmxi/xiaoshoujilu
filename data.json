@@ -14,7 +14,14 @@
       "name": "3D打印杂货饰品铺"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "id": "pmxn2z0eb1kup",
+      "name": "werwer收纳小屋",
+      "base": 0,
+      "variants": []
+    }
+  ],
   "orders": [],
   "rates": {
     "hour": 0.1
