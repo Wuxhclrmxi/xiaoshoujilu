@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "stores": [
     {
       "id": "1",
@@ -38,8 +38,7 @@
           ],
           "extraGrams": 5,
           "hours": 6,
-          "price": 20,
-          "waste": 1
+          "price": 20
         }
       ]
     },
@@ -991,32 +990,38 @@
     {
       "id": "m1",
       "name": "PLA",
-      "gram": 0.15
+      "price": 0.15,
+      "cost": 0
     },
     {
       "id": "m2",
       "name": "哑光PLA",
-      "gram": 0.18
+      "price": 0.18,
+      "cost": 0
     },
     {
       "id": "m3",
       "name": "人鱼姬",
-      "gram": 0.25
+      "price": 0.25,
+      "cost": 0
     },
     {
       "id": "m4",
       "name": "PETG",
-      "gram": 0.15
+      "price": 0.15,
+      "cost": 0
     },
     {
       "id": "m5",
       "name": "ABS",
-      "gram": 0.25
+      "price": 0.25,
+      "cost": 0
     },
     {
       "id": "m6",
       "name": "TPV",
-      "gram": 0.35
+      "price": 0.35,
+      "cost": 0
     }
   ],
   "colors": [
