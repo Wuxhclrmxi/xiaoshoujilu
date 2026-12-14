@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "stores": [
     {
       "id": "1",
@@ -197,13 +197,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-06",
@@ -219,13 +218,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-05",
@@ -241,13 +239,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-05",
@@ -263,13 +260,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-06",
@@ -285,13 +281,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-06",
@@ -307,13 +302,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-06",
@@ -329,13 +323,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-03",
@@ -351,13 +344,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-03",
@@ -373,13 +365,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-02",
@@ -395,13 +386,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-02",
@@ -417,13 +407,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-02",
@@ -439,13 +428,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-01",
@@ -461,13 +449,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-07",
@@ -483,13 +470,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-02",
@@ -505,13 +491,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-07",
@@ -527,13 +512,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-07",
@@ -549,13 +533,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-07",
@@ -571,13 +554,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-07",
@@ -593,13 +575,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-08",
@@ -615,13 +596,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-08",
@@ -637,13 +617,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-08",
@@ -659,13 +638,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-08",
@@ -681,13 +659,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-11",
@@ -703,13 +680,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-11",
@@ -725,13 +701,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-11",
@@ -747,13 +722,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-11",
@@ -769,13 +743,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-11",
@@ -791,13 +764,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-11",
@@ -813,13 +785,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-12",
@@ -835,13 +806,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-09",
@@ -857,13 +827,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-11",
@@ -879,13 +848,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-13",
@@ -901,13 +869,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     },
     {
       "date": "2026-12-13",
@@ -923,13 +890,12 @@
       "logi": 0,
       "price": 0,
       "colorId": "",
-      "matId": "",
-      "grams": 0,
       "extraGrams": 0,
       "hours": 0,
       "waste": 0,
       "modelingFee": 0,
-      "discount": 0
+      "discount": 0,
+      "comps": []
     }
   ],
   "rates": {
