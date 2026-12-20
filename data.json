@@ -67,35 +67,6 @@
   ],
   "orders": [
     {
-      "date": "2026-12-14",
-      "storeId": "1",
-      "productId": "pmxn2z0eb1kup",
-      "qty": 1,
-      "deadline": "",
-      "orderNo": "",
-      "colorId": "c2",
-      "custom": false,
-      "ship": "pending",
-      "make": "todo",
-      "note": "",
-      "id": "omxn3zi814f1v",
-      "comps": [
-        {
-          "matId": "mmxn318k92dbi",
-          "grams": 840
-        }
-      ],
-      "extraGrams": 0,
-      "hours": 0,
-      "price": 0,
-      "logi": 0,
-      "modelingFee": 0,
-      "discount": 0,
-      "waste": 0,
-      "matId": "",
-      "grams": 0
-    },
-    {
       "date": "2026-12-11",
       "storeId": "2",
       "productId": "pmxvdug01brw1",
