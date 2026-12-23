@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 9,
   "stores": [
     {
       "id": "1",
@@ -37,32 +37,38 @@
     {
       "id": "pmxvdos33dhnb",
       "name": "werwer蝴蝶结发圈收纳架",
-      "base": 0
+      "base": 0,
+      "variants": []
     },
     {
       "id": "pmxvdpiwqe0jm",
       "name": "werwer抽拉式收纳盒",
-      "base": 0
+      "base": 0,
+      "variants": []
     },
     {
       "id": "pmxvdr4xay9ev",
       "name": "werwer收纳盒掀盖版",
-      "base": 0
+      "base": 0,
+      "variants": []
     },
     {
       "id": "pmxvdsk28e6h3",
       "name": "werwer桌面小抽屉",
-      "base": 0
+      "base": 0,
+      "variants": []
     },
     {
       "id": "pmxvdug01brw1",
       "name": "werwer蝴蝶结纸巾盒",
-      "base": 0
+      "base": 0,
+      "variants": []
     },
     {
       "id": "pmxve1jtavz7b",
       "name": "werwer厚版蝴蝶结抽屉",
-      "base": 0
+      "base": 0,
+      "variants": []
     }
   ],
   "orders": [
@@ -76,7 +82,17 @@
       "ship": "pending",
       "make": "todo",
       "note": "丝绸浅粉",
-      "id": "omxvdxb81y2gy"
+      "id": "omxvdxb81y2gy",
+      "logi": 0,
+      "price": 0,
+      "colorId": "",
+      "custom": false,
+      "comps": [],
+      "extraGrams": 0,
+      "hours": 0,
+      "waste": 0,
+      "modelingFee": 0,
+      "discount": 0
     },
     {
       "date": "2026-12-11",
@@ -88,7 +104,17 @@
       "ship": "pending",
       "make": "todo",
       "note": "哑光薄粉",
-      "id": "omxvdyqhj4k7x"
+      "id": "omxvdyqhj4k7x",
+      "logi": 0,
+      "price": 0,
+      "colorId": "",
+      "custom": false,
+      "comps": [],
+      "extraGrams": 0,
+      "hours": 0,
+      "waste": 0,
+      "modelingFee": 0,
+      "discount": 0
     },
     {
       "date": "2026-12-11",
@@ -100,7 +126,17 @@
       "ship": "pending",
       "make": "todo",
       "note": "",
-      "id": "omxve2pgsjnqf"
+      "id": "omxve2pgsjnqf",
+      "logi": 0,
+      "price": 0,
+      "colorId": "",
+      "custom": false,
+      "comps": [],
+      "extraGrams": 0,
+      "hours": 0,
+      "waste": 0,
+      "modelingFee": 0,
+      "discount": 0
     },
     {
       "date": "2026-12-15",
@@ -112,7 +148,17 @@
       "ship": "pending",
       "make": "todo",
       "note": "哑光薄粉",
-      "id": "omxve3zhr289h"
+      "id": "omxve3zhr289h",
+      "logi": 0,
+      "price": 0,
+      "colorId": "",
+      "custom": false,
+      "comps": [],
+      "extraGrams": 0,
+      "hours": 0,
+      "waste": 0,
+      "modelingFee": 0,
+      "discount": 0
     },
     {
       "date": "2026-12-15",
@@ -124,7 +170,17 @@
       "ship": "pending",
       "make": "todo",
       "note": "哑光薄粉",
-      "id": "omxve5segho23"
+      "id": "omxve5segho23",
+      "logi": 0,
+      "price": 0,
+      "colorId": "",
+      "custom": false,
+      "comps": [],
+      "extraGrams": 0,
+      "hours": 0,
+      "waste": 0,
+      "modelingFee": 0,
+      "discount": 0
     },
     {
       "date": "2026-12-19",
@@ -136,7 +192,17 @@
       "ship": "pending",
       "make": "todo",
       "note": "哑光薄粉",
-      "id": "omxve8cl480aq"
+      "id": "omxve8cl480aq",
+      "logi": 0,
+      "price": 0,
+      "colorId": "",
+      "custom": false,
+      "comps": [],
+      "extraGrams": 0,
+      "hours": 0,
+      "waste": 0,
+      "modelingFee": 0,
+      "discount": 0
     },
     {
       "date": "2026-12-19",
@@ -148,7 +214,17 @@
       "ship": "pending",
       "make": "todo",
       "note": "哑光薄粉",
-      "id": "omxve9fzwh6h9"
+      "id": "omxve9fzwh6h9",
+      "logi": 0,
+      "price": 0,
+      "colorId": "",
+      "custom": false,
+      "comps": [],
+      "extraGrams": 0,
+      "hours": 0,
+      "waste": 0,
+      "modelingFee": 0,
+      "discount": 0
     }
   ],
   "rates": {
